@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MadMedia Developing Company</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- THREE.JS CANVAS — fixed background, behind everything -->
+  <canvas id="threeCanvas"></canvas>
+
+  <!-- PRELOADER -->
+  <div id="preloader" class="preloader">
+    <div class="pre-panel pre-panel-top"></div>
+    <div class="pre-panel pre-panel-bottom"></div>
+    <div class="pre-content">
+      <div class="pre-logo">
+        <span class="logo-mad">MAD</span><span class="logo-media">MEDIA</span>
+      </div>
+      <div class="pre-tagline">Developing Company</div>
+      <div class="pre-bottom">
+        <div class="pre-counter" id="preCounter">00</div>
+        <div class="pre-progress"><div class="pre-bar" id="preBar"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CUSTOM CURSOR -->
+  <div id="cursor" class="cursor"></div>
+  <div id="cursorDot" class="cursor-dot"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mad">MAD</span><span class="logo-media">MEDIA</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#services" class="nav-item-3d"><span class="nav-f">Services</span><span class="nav-b">Services</span></a></li>
+        <li><a href="#about" class="nav-item-3d"><span class="nav-f">About</span><span class="nav-b">About</span></a></li>
+        <li><a href="#work" class="nav-item-3d"><span class="nav-f">Work</span><span class="nav-b">Work</span></a></li>
+        <li><a href="#contact" class="nav-item-3d"><span class="nav-f">Contact</span><span class="nav-b">Contact</span></a></li>
+      </ul>
+      <a href="#contact" class="btn-nav">Get a Quote</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO — transparent, shows Three.js behind it -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        Available for new projects
+      </div>
+      <h1 class="hero-title">
+        <span class="line-mask"><span class="line">We Build <span class="gradient-text">Digital</span></span></span>
+        <span class="line-mask"><span class="line">Experiences That <span class="gradient-text">Matter</span></span></span>
+      </h1>
+      <p class="hero-sub">
+        Web Development · App Development · Game Development · Digital Marketing
+      </p>
+      <div class="hero-cta">
+        <a href="#services" class="btn-primary"><span>Explore Services</span><span class="btn-arrow">→</span></a>
+        <a href="#work" class="btn-ghost">View Our Work <span class="arrow">→</span></a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="120">0</span><span class="stat-plus">+</span><p>Projects Done</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="40">0</span><span class="stat-plus">+</span><p>Happy Clients</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span><p>Years Exp.</p></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="card-glow"></div>
+        <div class="card-inner"><div class="card-icon">🌐</div><p>Web Dev</p></div>
+      </div>
+      <div class="hero-card">
+        <div class="card-glow"></div>
+        <div class="card-inner"><div class="card-icon">📱</div><p>App Dev</p></div>
+      </div>
+      <div class="hero-card">
+        <div class="card-glow"></div>
+        <div class="card-inner"><div class="card-icon">🎮</div><p>Game Dev</p></div>
+      </div>
+      <div class="hero-card">
+        <div class="card-glow"></div>
+        <div class="card-inner"><div class="card-icon">📈</div><p>Marketing</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>Web Development</span><span class="sep">✦</span>
+      <span>Mobile Apps</span><span class="sep">✦</span>
+      <span>Game Development</span><span class="sep">✦</span>
+      <span>Digital Marketing</span><span class="sep">✦</span>
+      <span>UI/UX Design</span><span class="sep">✦</span>
+      <span>Brand Identity</span><span class="sep">✦</span>
+      <span>SEO Optimization</span><span class="sep">✦</span>
+      <span>Web Development</span><span class="sep">✦</span>
+      <span>Mobile Apps</span><span class="sep">✦</span>
+      <span>Game Development</span><span class="sep">✦</span>
+      <span>Digital Marketing</span><span class="sep">✦</span>
+      <span>UI/UX Design</span><span class="sep">✦</span>
+      <span>Brand Identity</span><span class="sep">✦</span>
+      <span>SEO Optimization</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">What We Do</p>
+        <h2 class="section-title">Our <span class="gradient-text">Services</span></h2>
+        <p class="section-desc">From idea to launch — we cover every step of your digital journey.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="8" width="40" height="28" rx="4" stroke="currentColor" stroke-width="2.5"/><path d="M16 44h16M24 36v8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M14 22l4 4-4 4M20 30h8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="service-num">01</div>
+          <h3>Web Development</h3>
+          <p>Custom websites and web apps built with modern technologies. Fast, responsive, and SEO-ready from day one.</p>
+          <ul class="service-tags"><li>React / Next.js</li><li>Node.js</li><li>CMS</li><li>E-Commerce</li></ul>
+          <a href="#contact" class="service-link">Start a project →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="14" y="2" width="20" height="44" rx="5" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="40" r="2" fill="currentColor"/><path d="M19 8h10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="service-num">02</div>
+          <h3>App Development</h3>
+          <p>Native and cross-platform mobile applications for iOS and Android. Smooth UX, rock-solid performance.</p>
+          <ul class="service-tags"><li>React Native</li><li>Flutter</li><li>iOS</li><li>Android</li></ul>
+          <a href="#contact" class="service-link">Start a project →</a>
+        </div>
+        <div class="service-card featured">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 4L44 14v20L24 44 4 34V14L24 4z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="2.5"/><path d="M24 4v14M44 14L30 20M44 34L30 28M24 44V30M4 34l14-6M4 14l14 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="service-num">03</div>
+          <h3>Game Development</h3>
+          <p>Immersive 2D and 3D games for web, desktop, and mobile. We turn creative concepts into playable realities.</p>
+          <ul class="service-tags"><li>Unity</li><li>Unreal</li><li>WebGL</li><li>Indie Games</li></ul>
+          <a href="#contact" class="service-link">Start a project →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M6 34l10-12 8 6 10-16 8 10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="4" y="4" width="40" height="40" rx="4" stroke="currentColor" stroke-width="2.5"/><circle cx="36" cy="16" r="4" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <div class="service-num">04</div>
+          <h3>Digital Marketing</h3>
+          <p>Data-driven campaigns that grow your brand. SEO, social ads, content strategy — we make your business visible.</p>
+          <ul class="service-tags"><li>SEO</li><li>Social Ads</li><li>Google Ads</li><li>Analytics</li></ul>
+          <a href="#contact" class="service-link">Start a project →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-left">
+        <div class="about-img-wrap">
+          <div class="about-img-bg"></div>
+          <div class="about-img-card">
+            <div class="about-stat-box">
+              <span class="big-num">5+</span>
+              <span>Years of<br/>Excellence</span>
+            </div>
+          </div>
+          <div class="floating-badge badge-1"><span>🏆</span> Top Agency 2024</div>
+          <div class="floating-badge badge-2"><span>⚡</span> Fast Delivery</div>
+        </div>
+      </div>
+      <div class="about-right">
+        <p class="section-label">About Us</p>
+        <h2 class="section-title">We Are <span class="gradient-text">MadMedia</span></h2>
+        <p class="about-desc">MadMedia Developing Company is a full-service digital agency that transforms ideas into powerful digital products. We combine strategic thinking with technical mastery to deliver results that move the needle.</p>
+        <p class="about-desc">From startups to enterprises — we partner with ambitious businesses that want to stand out in the digital world.</p>
+        <div class="about-features">
+          <div class="feature"><div class="feature-icon">✓</div><div><strong>Client-First Approach</strong><p>Your vision drives every decision we make.</p></div></div>
+          <div class="feature"><div class="feature-icon">✓</div><div><strong>Agile Delivery</strong><p>Fast iterations, transparent progress, on-time launch.</p></div></div>
+          <div class="feature"><div class="feature-icon">✓</div><div><strong>End-to-End Expertise</strong><p>Strategy, design, development, and marketing under one roof.</p></div></div>
+        </div>
+        <a href="#contact" class="btn-primary"><span>Work With Us</span><span class="btn-arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Portfolio</p>
+        <h2 class="section-title">Our <span class="gradient-text">Work</span></h2>
+        <p class="section-desc">A glimpse of what we've built for our clients.</p>
+      </div>
+      <div class="work-grid">
+        <div class="work-card work-card-wide">
+          <div class="work-bg" style="background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460)">
+            <div class="work-mockup web-mockup">
+              <div class="browser-bar"><span></span><span></span><span></span></div>
+              <div class="browser-body"><div class="mock-hero"></div><div class="mock-cards"><div class="mock-card"></div><div class="mock-card"></div><div class="mock-card"></div></div></div>
+            </div>
+          </div>
+          <div class="work-info"><span class="work-tag">Web Development</span><h3>E-Commerce Platform</h3><p>Full-stack online store with custom CMS and payment integration</p></div>
+        </div>
+        <div class="work-card">
+          <div class="work-bg" style="background:linear-gradient(135deg,#0d0d0d,#1a0533,#2d1b69)">
+            <div class="work-mockup phone-mockup">
+              <div class="phone-notch"></div>
+              <div class="phone-screen"><div class="phone-app-icon"></div><div class="phone-list"><div class="phone-item"></div><div class="phone-item"></div><div class="phone-item short"></div></div></div>
+            </div>
+          </div>
+          <div class="work-info"><span class="work-tag">App Development</span><h3>Fitness Tracker App</h3><p>Cross-platform mobile app with real-time sync</p></div>
+        </div>
+        <div class="work-card">
+          <div class="work-bg" style="background:linear-gradient(135deg,#0a1628,#1e3a5f,#0d4f3c)">
+            <div class="work-mockup game-mockup">
+              <div class="game-screen"><div class="game-stars"></div><div class="game-player"></div><div class="game-floor"></div></div>
+            </div>
+          </div>
+          <div class="work-info"><span class="work-tag">Game Development</span><h3>2D Platformer Game</h3><p>Indie game shipped on Steam and mobile stores</p></div>
+        </div>
+        <div class="work-card work-card-wide">
+          <div class="work-bg" style="background:linear-gradient(135deg,#1a0010,#3d0030,#1a1a00)">
+            <div class="work-mockup chart-mockup">
+              <div class="chart-bars">
+                <div class="bar" style="height:40%"></div><div class="bar" style="height:65%"></div><div class="bar" style="height:55%"></div><div class="bar" style="height:80%"></div><div class="bar" style="height:70%"></div><div class="bar" style="height:90%"></div><div class="bar" style="height:75%"></div>
+              </div>
+              <div class="chart-line"></div>
+            </div>
+          </div>
+          <div class="work-info"><span class="work-tag">Digital Marketing</span><h3>Brand Growth Campaign</h3><p>200% ROI increase through targeted social ads and SEO strategy</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">How We Work</p>
+        <h2 class="section-title">Our <span class="gradient-text">Process</span></h2>
+      </div>
+      <div class="process-steps">
+        <div class="process-step"><div class="step-num">01</div><div class="step-icon">💡</div><h3>Discover</h3><p>We dive deep into your goals, audience, and market to craft the right strategy.</p></div>
+        <div class="process-arrow">→</div>
+        <div class="process-step"><div class="step-num">02</div><div class="step-icon">✏️</div><h3>Design</h3><p>We create stunning visuals and intuitive UX that captivate users.</p></div>
+        <div class="process-arrow">→</div>
+        <div class="process-step"><div class="step-num">03</div><div class="step-icon">⚙️</div><h3>Develop</h3><p>Clean code, modern stack, and rigorous testing for a rock-solid product.</p></div>
+        <div class="process-arrow">→</div>
+        <div class="process-step"><div class="step-num">04</div><div class="step-icon">🚀</div><h3>Launch</h3><p>Go live with confidence and ongoing support to keep you ahead.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Testimonials</p>
+        <h2 class="section-title">What Clients <span class="gradient-text">Say</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"MadMedia delivered our platform 2 weeks ahead of schedule. The quality was beyond what we expected — truly a top-tier team."</p>
+          <div class="testi-author"><div class="testi-avatar">AC</div><div><strong>Alex Constantin</strong><span>CEO, TechStart SRL</span></div></div>
+        </div>
+        <div class="testi-card featured">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Our app downloads tripled after their digital marketing campaign. These guys know exactly what they're doing. 100% recommend."</p>
+          <div class="testi-author"><div class="testi-avatar">MP</div><div><strong>Maria Popescu</strong><span>Founder, FitLife App</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"The game they built for us is just incredible. Players love it and it's been a massive hit. We're already planning the sequel with MadMedia."</p>
+          <div class="testi-author"><div class="testi-avatar">RD</div><div><strong>Radu Dumitru</strong><span>Creative Director, PixelStudio</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-left">
+          <p class="section-label">Get In Touch</p>
+          <h2 class="section-title">Let's Build Something <span class="gradient-text">Amazing</span></h2>
+          <p class="contact-desc">Have a project in mind? We'd love to hear about it. Send us a message and we'll get back to you within 24 hours.</p>
+          <div class="contact-info">
+            <div class="contact-item"><span class="contact-icon">📧</span><span>contact@madmedia.dev</span></div>
+            <div class="contact-item"><span class="contact-icon">📍</span><span>Romania · Available Worldwide</span></div>
+            <div class="contact-item"><span class="contact-icon">⏰</span><span>Mon–Fri, 9am–6pm EET</span></div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7M7 7v.5M12 17v-4a2 2 0 014 0v4M12 10v7"/></svg></a>
+            <a href="#" class="social-link" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.15a8.16 8.16 0 004.77 1.52V7.23a4.85 4.85 0 01-1-.54z"/></svg></a>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group"><label for="name">Your Name</label><input type="text" id="name" placeholder="John Doe" required /></div>
+              <div class="form-group"><label for="email">Email Address</label><input type="email" id="email" placeholder="john@company.com" required /></div>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <select id="service">
+                <option value="">Select a service...</option>
+                <option>Web Development</option><option>App Development</option><option>Game Development</option><option>Digital Marketing</option><option>Full Package</option>
+              </select>
+            </div>
+            <div class="form-group"><label for="message">Project Details</label><textarea id="message" rows="4" placeholder="Tell us about your project..." required></textarea></div>
+            <button type="submit" class="btn-primary btn-full"><span>Send Message</span><span class="btn-arrow">→</span></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo"><span class="logo-mad">MAD</span><span class="logo-media">MEDIA</span></a>
+        <p>Building the future,<br/>one pixel at a time.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col"><h4>Services</h4><a href="#services">Web Development</a><a href="#services">App Development</a><a href="#services">Game Development</a><a href="#services">Digital Marketing</a></div>
+        <div class="footer-col"><h4>Company</h4><a href="#about">About Us</a><a href="#work">Portfolio</a><a href="#contact">Contact</a><a href="#">Careers</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 MadMedia Developing Company. All rights reserved.</p></div>
+  </footer>
+
+  <!-- CDN SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
